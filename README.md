@@ -27,14 +27,14 @@ A self-hosted observability stack for Codex, Claude Code, and Gemini CLI. One Gr
      upstream quirk of jamesgeorge007/github-activity-readme — do not "fix" them here. -->
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#30](https://github.com/bunkerity/bunkerweb-mcp/pull/30#issuecomment-7275007110) in [bunkerity/bunkerweb-mcp](https://github.com/bunkerity/bunkerweb-mcp)
-2. 🗣 Commented on [#29](https://github.com/bunkerity/bunkerweb-mcp/pull/29#issuecomment-7275005034) in [bunkerity/bunkerweb-mcp](https://github.com/bunkerity/bunkerweb-mcp)
-3. ❌ Closed PR [#23](undefined) in [bunkerity/bunkerweb-mcp](https://github.com/bunkerity/bunkerweb-mcp)
-4. 🗣 Commented on [#23](https://github.com/bunkerity/bunkerweb-mcp/pull/23#issuecomment-7275001654) in [bunkerity/bunkerweb-mcp](https://github.com/bunkerity/bunkerweb-mcp)
-5. ❌ Merged PR [#4260](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
-6. 💪 Opened PR [#4260](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
-7. ❌ Merged PR [#67](undefined) in [bunkerity/bunkerweb-templates](https://github.com/bunkerity/bunkerweb-templates)
-8. 💪 Opened PR [#67](undefined) in [bunkerity/bunkerweb-templates](https://github.com/bunkerity/bunkerweb-templates)
-9. 🗣 Commented on [#4214](https://github.com/bunkerity/bunkerweb/issues/4214#issuecomment-7105855521) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
-10. 🗣 Commented on [#4214](https://github.com/bunkerity/bunkerweb/issues/4214#issuecomment-7106198820) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+1. ❌ Merged PR [#2](undefined) in [bunkerity/renovate-config](https://github.com/bunkerity/renovate-config)
+2. 💪 Opened PR [#2](undefined) in [bunkerity/renovate-config](https://github.com/bunkerity/renovate-config)
+3.  Assigned issue [#4261](https://github.com/bunkerity/bunkerweb/issues/4261) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+4.  Labeled issue [#4261](https://github.com/bunkerity/bunkerweb/issues/4261) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+5. 🗣 Commented on [#4261](https://github.com/bunkerity/bunkerweb/issues/4261#issuecomment-7286277176) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+6.  Assigned issue [#4215](https://github.com/bunkerity/bunkerweb/issues/4215) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+7.  Labeled issue [#4215](https://github.com/bunkerity/bunkerweb/issues/4215) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+8. 🗣 Commented on [#4215](https://github.com/bunkerity/bunkerweb/issues/4215#issuecomment-7286274063) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+9.  Assigned issue [#4249](https://github.com/bunkerity/bunkerweb/issues/4249) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+10.  Labeled issue [#4249](https://github.com/bunkerity/bunkerweb/issues/4249) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
 <!--END_SECTION:activity-->
