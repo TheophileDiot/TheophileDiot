@@ -27,14 +27,14 @@ A self-hosted observability stack for Codex, Claude Code, and Gemini CLI. One Gr
      upstream quirk of jamesgeorge007/github-activity-readme — do not "fix" them here. -->
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#35](https://github.com/bunkerity/terraform-provider-bunkerweb/issues/35#issuecomment-7309513374) in [bunkerity/terraform-provider-bunkerweb](https://github.com/bunkerity/terraform-provider-bunkerweb)
-2. ❌ Merged PR [#151](undefined) in [bunkerity/bunkerweb-helm](https://github.com/bunkerity/bunkerweb-helm)
-3. ❌ Closed PR [#38](undefined) in [bunkerity/bunkerweb-mcp](https://github.com/bunkerity/bunkerweb-mcp)
-4. ❌ Closed PR [#4236](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
-5. ❌ Closed PR [#4230](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
-6. ❌ Merged PR [#2](undefined) in [bunkerity/renovate-config](https://github.com/bunkerity/renovate-config)
-7. 💪 Opened PR [#2](undefined) in [bunkerity/renovate-config](https://github.com/bunkerity/renovate-config)
-8.  Assigned issue [#4261](https://github.com/bunkerity/bunkerweb/issues/4261) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
-9.  Labeled issue [#4261](https://github.com/bunkerity/bunkerweb/issues/4261) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
-10. 🗣 Commented on [#4261](https://github.com/bunkerity/bunkerweb/issues/4261#issuecomment-7286277176) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+1. ❌ Merged PR [#4269](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+2. 💪 Opened PR [#4269](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+3. 🗣 Commented on [#4252](https://github.com/bunkerity/bunkerweb/pull/4252#issuecomment-7373488531) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+4. 🗣 Commented on [#4263](https://github.com/bunkerity/bunkerweb/pull/4263#issuecomment-7373500653) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+5. 🗣 Commented on [#62](https://github.com/coreruleset/plugin-registry/pull/62#issuecomment-7371626585) in [coreruleset/plugin-registry](https://github.com/coreruleset/plugin-registry)
+6. 🗣 Commented on [#62](https://github.com/coreruleset/plugin-registry/pull/62#issuecomment-7353517777) in [coreruleset/plugin-registry](https://github.com/coreruleset/plugin-registry)
+7. 💪 Opened PR [#62](undefined) in [coreruleset/plugin-registry](https://github.com/coreruleset/plugin-registry)
+8. 🗣 Commented on [#35](https://github.com/bunkerity/terraform-provider-bunkerweb/issues/35#issuecomment-7309513374) in [bunkerity/terraform-provider-bunkerweb](https://github.com/bunkerity/terraform-provider-bunkerweb)
+9. ❌ Merged PR [#151](undefined) in [bunkerity/bunkerweb-helm](https://github.com/bunkerity/bunkerweb-helm)
+10. ❌ Closed PR [#38](undefined) in [bunkerity/bunkerweb-mcp](https://github.com/bunkerity/bunkerweb-mcp)
 <!--END_SECTION:activity-->
