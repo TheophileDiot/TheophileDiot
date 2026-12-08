@@ -27,14 +27,14 @@ A self-hosted observability stack for Codex, Claude Code, and Gemini CLI. One Gr
      upstream quirk of jamesgeorge007/github-activity-readme — do not "fix" them here. -->
 
 <!--START_SECTION:activity-->
-1. ❌ Merged PR [#4282](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
-2. 💪 Opened PR [#4282](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
-3. ❌ Merged PR [#155](undefined) in [bunkerity/bunkerweb-helm](https://github.com/bunkerity/bunkerweb-helm)
-4. 🔒 Closed issue [#150](https://github.com/bunkerity/bunkerweb-helm/issues/150) in [bunkerity/bunkerweb-helm](https://github.com/bunkerity/bunkerweb-helm)
-5. 💪 Opened PR [#155](undefined) in [bunkerity/bunkerweb-helm](https://github.com/bunkerity/bunkerweb-helm)
-6. ❌ Merged PR [#19341](undefined) in [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE)
-7. 💪 Opened PR [#19341](undefined) in [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE)
-8. 🔒 Closed issue [#4024](https://github.com/bunkerity/bunkerweb/issues/4024) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
-9. 🔒 Closed issue [#4261](https://github.com/bunkerity/bunkerweb/issues/4261) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
-10. 🔒 Closed issue [#4249](https://github.com/bunkerity/bunkerweb/issues/4249) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+1. 🗣 Commented on [#4292](https://github.com/bunkerity/bunkerweb/pull/4292#issuecomment-7518565237) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+2. ❌ Closed PR [#4292](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+3. ❌ Merged PR [#4282](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+4. 💪 Opened PR [#4282](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+5. ❌ Merged PR [#155](undefined) in [bunkerity/bunkerweb-helm](https://github.com/bunkerity/bunkerweb-helm)
+6. 🔒 Closed issue [#150](https://github.com/bunkerity/bunkerweb-helm/issues/150) in [bunkerity/bunkerweb-helm](https://github.com/bunkerity/bunkerweb-helm)
+7. 💪 Opened PR [#155](undefined) in [bunkerity/bunkerweb-helm](https://github.com/bunkerity/bunkerweb-helm)
+8. ❌ Merged PR [#19341](undefined) in [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE)
+9. 💪 Opened PR [#19341](undefined) in [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE)
+10. 🔒 Closed issue [#4024](https://github.com/bunkerity/bunkerweb/issues/4024) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
 <!--END_SECTION:activity-->
