@@ -27,14 +27,14 @@ A self-hosted observability stack for Codex, Claude Code, and Gemini CLI. One Gr
      upstream quirk of jamesgeorge007/github-activity-readme — do not "fix" them here. -->
 
 <!--START_SECTION:activity-->
-1. ❌ Merged PR [#25](undefined) in [bunkerity/bunkerweb-skills](https://github.com/bunkerity/bunkerweb-skills)
-2. 💪 Opened PR [#25](undefined) in [bunkerity/bunkerweb-skills](https://github.com/bunkerity/bunkerweb-skills)
-3. ❌ Closed PR [#24](undefined) in [bunkerity/bunkerweb-skills](https://github.com/bunkerity/bunkerweb-skills)
-4. 🗣 Commented on [#24](https://github.com/bunkerity/bunkerweb-skills/pull/24#issuecomment-7747342804) in [bunkerity/bunkerweb-skills](https://github.com/bunkerity/bunkerweb-skills)
-5. 💪 Opened PR [#24](undefined) in [bunkerity/bunkerweb-skills](https://github.com/bunkerity/bunkerweb-skills)
-6. ❌ Merged PR [#23](undefined) in [bunkerity/bunkerweb-skills](https://github.com/bunkerity/bunkerweb-skills)
-7. 💪 Opened PR [#23](undefined) in [bunkerity/bunkerweb-skills](https://github.com/bunkerity/bunkerweb-skills)
-8. 🗣 Commented on [#4049](https://github.com/bunkerity/bunkerweb/pull/4049#issuecomment-7731651699) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
-9. 🗣 Commented on [#4048](https://github.com/bunkerity/bunkerweb/pull/4048#issuecomment-7731650919) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
-10. 🗣 Commented on [#4047](https://github.com/bunkerity/bunkerweb/pull/4047#issuecomment-7731650250) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+1. 🚀 Published release [v0.2.0](https://github.com/bunkerity/bunkerweb-skills/releases/tag/v0.2.0) in [bunkerity/bunkerweb-skills](https://github.com/bunkerity/bunkerweb-skills)
+2. ❌ Merged PR [#26](undefined) in [bunkerity/bunkerweb-skills](https://github.com/bunkerity/bunkerweb-skills)
+3. 💪 Opened PR [#26](undefined) in [bunkerity/bunkerweb-skills](https://github.com/bunkerity/bunkerweb-skills)
+4. 🗣 Commented on [#4308](https://github.com/bunkerity/bunkerweb/pull/4308#issuecomment-7763831249) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+5. ❌ Closed PR [#4279](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+6. ❌ Unlabeled PR [#4279](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+7. 🗣 Commented on [#4279](https://github.com/bunkerity/bunkerweb/pull/4279#issuecomment-7763827318) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+8. 🔒 Closed issue [#4242](https://github.com/bunkerity/bunkerweb/issues/4242) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+9. 🗣 Commented on [#4242](https://github.com/bunkerity/bunkerweb/issues/4242#issuecomment-7763826102) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+10. 🗣 Commented on [#4247](https://github.com/bunkerity/bunkerweb/issues/4247#issuecomment-7763825653) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
 <!--END_SECTION:activity-->
