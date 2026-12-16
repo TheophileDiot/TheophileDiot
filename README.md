@@ -27,14 +27,14 @@ A self-hosted observability stack for Codex, Claude Code, and Gemini CLI. One Gr
      upstream quirk of jamesgeorge007/github-activity-readme — do not "fix" them here. -->
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#4049](https://github.com/bunkerity/bunkerweb/pull/4049#issuecomment-7731651699) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
-2. 🗣 Commented on [#4048](https://github.com/bunkerity/bunkerweb/pull/4048#issuecomment-7731650919) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
-3. 🗣 Commented on [#4047](https://github.com/bunkerity/bunkerweb/pull/4047#issuecomment-7731650250) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
-4. ❌ Closed PR [#4147](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
-5. ❌ Closed PR [#4167](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
-6. ❌ Closed PR [#4146](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
-7. 🔒 Closed issue [#4293](https://github.com/bunkerity/bunkerweb/issues/4293) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
-8. ❌ Merged PR [#159](undefined) in [bunkerity/bunkerweb-helm](https://github.com/bunkerity/bunkerweb-helm)
-9. 💪 Opened PR [#159](undefined) in [bunkerity/bunkerweb-helm](https://github.com/bunkerity/bunkerweb-helm)
-10. ❌ Merged PR [#158](undefined) in [bunkerity/bunkerweb-helm](https://github.com/bunkerity/bunkerweb-helm)
+1. ❌ Merged PR [#25](undefined) in [bunkerity/bunkerweb-skills](https://github.com/bunkerity/bunkerweb-skills)
+2. 💪 Opened PR [#25](undefined) in [bunkerity/bunkerweb-skills](https://github.com/bunkerity/bunkerweb-skills)
+3. ❌ Closed PR [#24](undefined) in [bunkerity/bunkerweb-skills](https://github.com/bunkerity/bunkerweb-skills)
+4. 🗣 Commented on [#24](https://github.com/bunkerity/bunkerweb-skills/pull/24#issuecomment-7747342804) in [bunkerity/bunkerweb-skills](https://github.com/bunkerity/bunkerweb-skills)
+5. 💪 Opened PR [#24](undefined) in [bunkerity/bunkerweb-skills](https://github.com/bunkerity/bunkerweb-skills)
+6. ❌ Merged PR [#23](undefined) in [bunkerity/bunkerweb-skills](https://github.com/bunkerity/bunkerweb-skills)
+7. 💪 Opened PR [#23](undefined) in [bunkerity/bunkerweb-skills](https://github.com/bunkerity/bunkerweb-skills)
+8. 🗣 Commented on [#4049](https://github.com/bunkerity/bunkerweb/pull/4049#issuecomment-7731651699) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+9. 🗣 Commented on [#4048](https://github.com/bunkerity/bunkerweb/pull/4048#issuecomment-7731650919) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+10. 🗣 Commented on [#4047](https://github.com/bunkerity/bunkerweb/pull/4047#issuecomment-7731650250) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
 <!--END_SECTION:activity-->
