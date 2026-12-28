@@ -27,14 +27,14 @@ A self-hosted observability stack for Codex, Claude Code, and Gemini CLI. One Gr
      upstream quirk of jamesgeorge007/github-activity-readme — do not "fix" them here. -->
 
 <!--START_SECTION:activity-->
-1. ❌ Merged PR [#4324](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
-2. 💪 Opened PR [#4324](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
-3. ❌ Merged PR [#5637](undefined) in [intuitem/ciso-assistant-community](https://github.com/intuitem/ciso-assistant-community)
-4. 🗣 Commented on [#5637](https://github.com/intuitem/ciso-assistant-community/pull/5637#issuecomment-7945809973) in [intuitem/ciso-assistant-community](https://github.com/intuitem/ciso-assistant-community)
-5. 🗣 Commented on [#163](https://github.com/bunkerity/bunkerweb-helm/issues/163#issuecomment-7943039839) in [bunkerity/bunkerweb-helm](https://github.com/bunkerity/bunkerweb-helm)
-6. ❌ Merged PR [#166](undefined) in [bunkerity/bunkerweb-helm](https://github.com/bunkerity/bunkerweb-helm)
-7. 🗣 Commented on [#5637](https://github.com/intuitem/ciso-assistant-community/pull/5637#issuecomment-7942653112) in [intuitem/ciso-assistant-community](https://github.com/intuitem/ciso-assistant-community)
-8. 💪 Opened PR [#166](undefined) in [bunkerity/bunkerweb-helm](https://github.com/bunkerity/bunkerweb-helm)
-9. 💪 Opened PR [#5637](undefined) in [intuitem/ciso-assistant-community](https://github.com/intuitem/ciso-assistant-community)
-10. ❌ Merged PR [#76](undefined) in [bunkerity/bunkerweb-templates](https://github.com/bunkerity/bunkerweb-templates)
+1. ❗ Opened issue [#4331](https://github.com/bunkerity/bunkerweb/issues/4331) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+2.  Labeled issue [#4331](https://github.com/bunkerity/bunkerweb/issues/4331) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+3.  Labeled issue [#4331](https://github.com/bunkerity/bunkerweb/issues/4331) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+4.  Labeled issue [#4331](https://github.com/bunkerity/bunkerweb/issues/4331) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+5. ❌ Merged PR [#4324](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+6. 💪 Opened PR [#4324](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+7. ❌ Merged PR [#5637](undefined) in [intuitem/ciso-assistant-community](https://github.com/intuitem/ciso-assistant-community)
+8. 🗣 Commented on [#5637](https://github.com/intuitem/ciso-assistant-community/pull/5637#issuecomment-7945809973) in [intuitem/ciso-assistant-community](https://github.com/intuitem/ciso-assistant-community)
+9. 🗣 Commented on [#163](https://github.com/bunkerity/bunkerweb-helm/issues/163#issuecomment-7943039839) in [bunkerity/bunkerweb-helm](https://github.com/bunkerity/bunkerweb-helm)
+10. ❌ Merged PR [#166](undefined) in [bunkerity/bunkerweb-helm](https://github.com/bunkerity/bunkerweb-helm)
 <!--END_SECTION:activity-->
