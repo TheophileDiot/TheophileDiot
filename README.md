@@ -1,7 +1,6 @@
 <p>
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/header-night-narrow.svg">
-  <source media="(max-width: 600px)" srcset="./assets/header-day-narrow.svg">
+  <source media="(max-width: 600px)" srcset="./assets/header-narrow.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-night.svg">
   <img src="./assets/header-day.svg" alt="Théophile Diot, signed above an engraving of the Hérault: vineyards, limestone hills and a hilltop village" width="100%">
 </picture>
@@ -18,8 +17,7 @@ Tech Lead at [Bunkerity](https://www.bunkerity.com/) and maintainer of [BunkerWe
 
 <a href="https://github.com/bunkerity/bunkerweb">
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/card-bunkerweb-night-narrow.svg">
-  <source media="(max-width: 600px)" srcset="./assets/card-bunkerweb-day-narrow.svg">
+  <source media="(max-width: 600px)" srcset="./assets/card-bunkerweb-narrow.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/card-bunkerweb-night.svg">
   <img src="./assets/card-bunkerweb-day.svg" alt="Postcard with a print of a domed bunker on a hill. It asks: does the same rule hold everywhere? A pencil line circles Linux, Docker, Swarm and Kubernetes." width="100%">
 </picture>
@@ -37,8 +35,7 @@ An open-source, cloud-native Web Application Firewall built on NGINX. I work on 
 
 <a href="https://github.com/TheophileDiot/ai-cli-observability">
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/card-observability-night-narrow.svg">
-  <source media="(max-width: 600px)" srcset="./assets/card-observability-day-narrow.svg">
+  <source media="(max-width: 600px)" srcset="./assets/card-observability-narrow.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/card-observability-night.svg">
   <img src="./assets/card-observability-day.svg" alt="Postcard with a print of an observatory. It asks: what did the agents do today? A constellation links tokens, latency, errors and cost." width="100%">
 </picture>

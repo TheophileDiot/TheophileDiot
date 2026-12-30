@@ -9,7 +9,7 @@ GitHub profile README repository for the user `TheophileDiot`. The `README.md` a
 ## Repo layout
 
 - `README.md` — profile content shown on the GitHub profile page.
-- `assets/` — self-contained animated SVGs referenced from `README.md`: header and project cards (day, night, and their narrow versions), section title (day, night), closing shore (one dusk version, wide and narrow). Art and lettering are embedded; each file carries its own `prefers-reduced-motion` fallback.
+- `assets/` — self-contained animated SVGs referenced from `README.md`: header and project cards (day, night, and one narrow version that switches theme by itself), section title (day, night), closing shore (one dusk version, wide and narrow). Art and lettering are embedded; each file carries its own `prefers-reduced-motion` fallback.
 - `DESIGN.md` — artistic direction for the profile's visuals and copy.
 - `.github/workflows/activity.yml` — cron (`*/30 * * * *`) that runs `jamesgeorge007/github-activity-readme` to rewrite the activity section.
 - `.github/dependabot.yml` — daily Action version bumps.
@@ -23,4 +23,4 @@ Inside `README.md`, the block between `<!--START_SECTION:activity-->` and `<!--E
 - Commits authored by humans use a gitmoji prefix (e.g. `:zap: …`). Most history is automated commits from `github-actions[bot]` and `dependabot[bot]`; ignore those when scanning history for intent.
 - There are no linters, formatters, or tests configured. Don't add tooling unless asked.
 - The README is public-facing — treat copy and visual changes with the care due a personal bio.
-- Visual and copy changes follow `DESIGN.md`. Header and card images need day, night, and narrow versions: update all four together.
+- Visual and copy changes follow `DESIGN.md`. Header and card images are three files each (day, night, narrow): update all three together. The narrow file holds both looks and picks one with an internal `prefers-color-scheme` query. Never combine a width and a theme condition in one `<source>`, because GitHub's theme script overwrites the whole `media` attribute.

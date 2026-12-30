@@ -99,7 +99,7 @@ The kit’s `landscape-day.png` and `landscape-night.png` are 3200 × 800 panora
 
 | Project print | Subject and ink | Idea to carry into the story |
 | --- | --- | --- |
-| BunkerWeb | Castle in vermilion | A common boundary across several environments |
+| BunkerWeb | Domed bunker on a hill in vermilion | A common boundary across several environments |
 | BunkerWeb MCP | Aqueduct in ochre | What passes between systems and who decides |
 | Private platform | Lighthouse in petrol blue | Which signal an operator can trust |
 | AI CLI Observability | Observatory in deep violet | Making otherwise invisible activity measurable |
