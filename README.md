@@ -59,16 +59,16 @@ A self-hosted observability stack for Codex, Claude Code, and Gemini CLI. One Gr
      upstream quirk of jamesgeorge007/github-activity-readme — do not "fix" them here. -->
 
 <!--START_SECTION:activity-->
-1. ❌ Merged PR [#4336](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
-2. 💪 Opened PR [#4336](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
-3. ❌ Merged PR [#4334](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
-4. 💪 Opened PR [#4334](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
-5. ❌ Merged PR [#4333](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
-6. 💪 Opened PR [#4333](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
-7. 🗣 Commented on [#91](https://github.com/bunkerity/bunkerweb-templates/pull/91#issuecomment-8178490373) in [bunkerity/bunkerweb-templates](https://github.com/bunkerity/bunkerweb-templates)
-8. 🗣 Commented on [#88](https://github.com/bunkerity/bunkerweb-templates/pull/88#issuecomment-8178489746) in [bunkerity/bunkerweb-templates](https://github.com/bunkerity/bunkerweb-templates)
-9. 🗣 Commented on [#87](https://github.com/bunkerity/bunkerweb-templates/pull/87#issuecomment-8178489116) in [bunkerity/bunkerweb-templates](https://github.com/bunkerity/bunkerweb-templates)
-10. 🗣 Commented on [#86](https://github.com/bunkerity/bunkerweb-templates/pull/86#issuecomment-8178488586) in [bunkerity/bunkerweb-templates](https://github.com/bunkerity/bunkerweb-templates)
+1. 💪 Opened PR [#4339](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+2. 🔒 Closed issue [#75](https://github.com/bunkerity/bunkerweb-templates/issues/75) in [bunkerity/bunkerweb-templates](https://github.com/bunkerity/bunkerweb-templates)
+3. 🗣 Commented on [#75](https://github.com/bunkerity/bunkerweb-templates/issues/75#issuecomment-8226738164) in [bunkerity/bunkerweb-templates](https://github.com/bunkerity/bunkerweb-templates)
+4. ❌ Merged PR [#92](undefined) in [bunkerity/bunkerweb-templates](https://github.com/bunkerity/bunkerweb-templates)
+5. 💪 Opened PR [#92](undefined) in [bunkerity/bunkerweb-templates](https://github.com/bunkerity/bunkerweb-templates)
+6. 🗣 Commented on [#68](https://github.com/bunkerity/bunkerweb-templates/pull/68#issuecomment-8225811593) in [bunkerity/bunkerweb-templates](https://github.com/bunkerity/bunkerweb-templates)
+7. 🗣 Commented on [#68](https://github.com/bunkerity/bunkerweb-templates/pull/68#issuecomment-8222790463) in [bunkerity/bunkerweb-templates](https://github.com/bunkerity/bunkerweb-templates)
+8. ❌ Merged PR [#4336](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+9. 💪 Opened PR [#4336](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
+10. ❌ Merged PR [#4334](undefined) in [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
 <!--END_SECTION:activity-->
 
 </details>
